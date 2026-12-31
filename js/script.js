@@ -1,5 +1,5 @@
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~ script.js of and for book.bauska.org ~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<!--~~~~~~~~~~~~~~~~ script.js of UFO-Top-10-Landings for ufo-top10.bauska.org ~~~~~~~~~~~~~~~~~-->
 document.addEventListener('DOMContentLoaded', () => {
 
   // Theme Switcher Logic
